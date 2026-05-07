@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Virtual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Loja Virtual</h1>
+
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Produtos</a>
+      <a href="#">Carrinho</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="produtos">
+      <h2>Produtos</h2>
+
+      <div class="container-produtos">
+
+        <div class="card-produto">
+          <img src="0LL-0191-006_zoom1.webp" alt="Camisa Preta">
+          <h3>Camisa Preta</h3>
+          <p>R$ 59,90</p>
+          <button onclick="adicionarProduto(0)">Adicionar</button>
+        </div>
+
+        <div class="card-produto">
+          <img src="kd_18.webp" alt="Tênis Esportivo">
+          <h3>Tênis Esportivo</h3>
+          <p>R$ 199,90</p>
+          <button onclick="adicionarProduto(1)">Adicionar</button>
+        </div>
+
+        <div class="card-produto">
+          <img src="bone.jpg" alt="Boné Vermelho">
+          <h3>Boné Vermelho</h3>
+          <p>R$ 39,90</p>
+          <button onclick="adicionarProduto(2)">Adicionar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="carrinho">
+      <h2>Carrinho de Compras</h2>
+
+      <div id="lista-carrinho">
+        <p class="carrinho-vazio">O carrinho está vazio.</p>
+      </div>
+
+      <h3 id="total">Total: R$ 0,00</h3>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
